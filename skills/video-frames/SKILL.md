@@ -2,7 +2,7 @@
 name: video-frames
 description: Extract frames or short clips from videos using ffmpeg.
 homepage: https://ffmpeg.org
-metadata: {"openclaw":{"emoji":"🎞️","requires":{"bins":["ffmpeg"]},"install":[{"id":"brew","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (brew)"}]}}
+metadata: {"openclaw":{"emoji":"🎞️","requires":{"bins":["ffmpeg"]},"install":[{"id":"brew","kind":"brew","formula":"ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (brew)","os":["darwin"]},{"id":"apt","kind":"download","url":"apt:ffmpeg","bins":["ffmpeg"],"label":"Install ffmpeg (apt)","os":["linux"]}]}}
 ---
 
 # Video Frames (ffmpeg)
